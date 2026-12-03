@@ -1,3 +1,4 @@
+//who is greater
 #include<stdio.h>
 int main(){
     int a,b;
