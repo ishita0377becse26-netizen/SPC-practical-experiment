@@ -1,3 +1,5 @@
+//use of define function
+//ciecle diameter,circumfrence,area
 #include<stdio.h>
 #define p 3.14
 int main(){
