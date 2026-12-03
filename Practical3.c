@@ -1,3 +1,4 @@
+//square of number
 #include<stdio.h>
 void main(){
     int num;
