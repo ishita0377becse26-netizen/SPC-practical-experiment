@@ -1,4 +1,4 @@
-//to find the sum of n natural numbers
+//to find the sum of n factorial numbers
 #include<stdio.h>
 void main()
 {
