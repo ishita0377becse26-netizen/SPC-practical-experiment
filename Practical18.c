@@ -1,3 +1,4 @@
+//vowel or consotant
 #include<stdio.h>
 int main(){
     int c,b,a,e,i,o,u;
