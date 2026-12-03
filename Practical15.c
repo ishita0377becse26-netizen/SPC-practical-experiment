@@ -1,3 +1,4 @@
+//sum of each row of array
 #include <stdio.h>
 int main()
 {
