@@ -1,3 +1,4 @@
+//interest percentage
 #include<stdio.h>
 int main(){
     int p,r,t,n;
